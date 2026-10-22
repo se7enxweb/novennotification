@@ -38,7 +38,7 @@ $ViewList['list'] = array(
 	'unordered_params'			=> 	array( 'group' => 'Group', 'offset' => 'Offset' ),
 	'single_post_actions'		=> 	array(),
 	'post_action_parameters'	=> 	array(),
-	'default_navigation_part'	=> 'novennotificationnavigationpart',
+	'default_navigation_part'	=> 'notificationcontrolnavigationpart',
 );
 
 /*
@@ -54,6 +54,6 @@ $ViewList['view'] = array(
                                                                             'ObjectID' => 'ContentObjectID',
                                                                             'ViewMode' => 'ViewMode',
                                                                            'RedirectRelativeURI' => 'RedirectRelativeURI'  )),
-	'default_navigation_part'	=> 'novennotificationnavigationpart',
+	'default_navigation_part'	=> 'notificationcontrolnavigationpart',
 );
 
