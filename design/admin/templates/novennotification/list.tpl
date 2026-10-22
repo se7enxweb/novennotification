@@ -27,7 +27,7 @@
 					<p>{'Please select the group to display'|i18n('extension/novennotification/list')}</p>
 					<br />
 				    <div class="element">
-				        <select name="selectedGroup" onchange="window.location.href='/notificationcontrol/list/(group)/'+this.value+'/(offset)/0';">
+				        <select name="selectedGroup" onchange="window.location.href='{'notificationcontrol/list/(group)'|ezurl('no')}/'+this.value+'/(offset)/0';">
 				        	{def $gNode = ""}
 							{foreach $groupNodeIDs as $gNodeID}
 								{set $gNode = fetch( 'content', 'node', hash( 'node_id', $gNodeID ) )}
