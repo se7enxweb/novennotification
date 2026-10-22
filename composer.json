@@ -1,22 +1,40 @@
 {
-    "name": "eab/novennotification",
-    "description": "eZ Publish 4 extension to display or delete notifications for users",
+    "name": "se7enxweb/novennotification",
+    "description": "Exponential extension that lets administrators look up, change and delete the notification settings (item subscriptions and digest settings) of other users, from a Users notifications tab in the administration interface.",
+    "keywords": [ "exponential", "exponential-legacy", "legacy-extension", "notifications", "subscriptions", "digest", "users", "administration" ],
+    "homepage": "https://github.com/se7enxweb/novennotification",
+    "support": {
+        "issues": "https://github.com/se7enxweb/novennotification/issues",
+        "source": "https://github.com/se7enxweb/novennotification"
+    },
     "type": "ezpublish-legacy-extension",
-    "license": "GPL-2.0",
+    "license": "GPL-2.0-only",
     "authors": [
         {
             "name": "Jean-Luc Nguyen",
-            "homepage": "http://projects.ez.no/novennotification"
+            "role": "Original author (Noven, 2009)"
         },
         {
             "name": "Andy Caiger",
-            "homepage": "http://www.eab.co.uk"
+            "homepage": "http://www.eab.co.uk",
+            "role": "Maintainer 2012 - 2016"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
         }
     ],
+    "replace": {
+        "eab/novennotification": "self.version"
+    },
     "require": {
-        "ezsystems/ezpublish-legacy-installer": "*"
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "*"
     },
     "extra": {
+        "installer-name": "novennotification",
         "ezpublish-legacy-extension-name": "novennotification"
     }
 }
