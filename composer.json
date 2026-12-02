@@ -7,7 +7,7 @@
         "issues": "https://github.com/se7enxweb/novennotification/issues",
         "source": "https://github.com/se7enxweb/novennotification"
     },
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-only",
     "authors": [
         {
@@ -31,10 +31,11 @@
     },
     "require": {
         "php": ">=8.0",
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
         "installer-name": "novennotification",
+        "exponential-extension-name": "novennotification",
         "ezpublish-legacy-extension-name": "novennotification"
     }
 }
