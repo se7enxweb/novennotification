@@ -213,3 +213,5 @@ eZ Systems and was discontinued by its creator after about 18 years; Exponential
 continues its legacy kernel.
 
 The original notes from 2009 are kept in [doc/readme](doc/readme).
+
+**Official status:** Officially Approved for Exponential 6.

@@ -34,6 +34,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "installer-name": "novennotification",
         "exponential-extension-name": "novennotification",
         "ezpublish-legacy-extension-name": "novennotification"

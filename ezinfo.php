@@ -35,7 +35,8 @@ class novennotificationInfo
     {
         return array(
             'Name'      => "Noven Notification",
-            'Version'   => "0.9.3",
+            'Version'   => "0.9.4",
+            'Official status'   => "Approved",
             'Copyright' => "Copyright &copy; 2009 Jean-Luc Nguyen, Noven; 2012 - 2016 Andy Caiger; 2026 7x",
             'License'   => "GNU General Public License v2.0",
             'Info_url'  => "https://github.com/se7enxweb/novennotification",
